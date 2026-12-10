@@ -1,0 +1,167 @@
+<resources>
+    <string name="app_name">মেডিট্র্যাক (MediTrack)</string>
+
+    <!-- Login / Register -->
+    <string name="login_title">স্বাগতম</string>
+    <string name="login_subtitle">চালিয়ে যেতে সাইন ইন করুন</string>
+    <string name="register_title">অ্যাকাউন্ট তৈরি করুন</string>
+    <string name="register_subtitle">আজই MediTrack-এ যুক্ত হোন</string>
+    <string name="hint_email">ইমেইল ঠিকানা</string>
+    <string name="hint_password">পাসওয়ার্ড</string>
+    <string name="hint_name">পূর্ণ নাম</string>
+    <string name="hint_age">বয়স</string>
+    <string name="label_gender">লিঙ্গ</string>
+    <string name="hint_confirm_password">পাসওয়ার্ড নিশ্চিত করুন</string>
+    <string name="hint_emergency_contact">জরুরি যোগাযোগের নম্বর</string>
+    <string name="btn_login">সাইন ইন</string>
+    <string name="btn_register">অ্যাকাউন্ট তৈরি করুন</string>
+    <string name="text_no_account">অ্যাকাউন্ট নেই? রেজিস্টার করুন</string>
+    <string name="text_have_account">আগেই অ্যাকাউন্ট আছে? সাইন ইন করুন</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">ড্যাশবোর্ড</string>
+    <string name="dashboard_greeting">হ্যালো, %s</string>
+    <string name="dashboard_subtitle">আপনার দৈনন্দিন ওষুধের তালিকা</string>
+    <string name="adherence_title">আজকের ওষুধ গ্রহণের হার</string>
+    <string name="upcoming_meds">আসন্ন ওষুধের তালিকা</string>
+    <string name="no_meds_today">কোনো ওষুধ নির্ধারিত নেই</string>
+    <string name="quick_actions">দ্রুত সেবা</string>
+    <string name="water_tracker_title">দৈনিক পানি পান</string>
+    <string name="btn_add_glass">+১ গ্লাস</string>
+
+    <!-- Action Buttons -->
+    <string name="action_add_medicine">ওষুধ যোগ করুন</string>
+    <string name="action_prescriptions">প্রেসক্রিপশন</string>
+    <string name="action_pharmacy">নিকটস্থ ফার্মেসি</string>
+    <string name="action_emergency">জরুরি SOS</string>
+    <string name="action_vitals">স্বাস্থ্য পরিমাপ</string>
+    <string name="action_appointments">ডাক্তার অ্যাপয়েন্টমেন্ট</string>
+    <string name="action_history">ইতিহাস ও PDF</string>
+    <string name="action_ai">AI</string>
+    <string name="action_ai_drawer">AI স্বাস্থ্য সহায়ক</string>
+    <string name="action_settings">সেটিংস</string>
+    <string name="action_profile">প্রোফাইল</string>
+    <string name="nav_rx">প্রেসক্রিপশন</string>
+    <string name="nav_ai">AI</string>
+    <string name="nav_vitals">পরিমাপ</string>
+    <string name="nav_visits">ভিজিট</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="cd_back">ফিরে যান</string>
+    <string name="cd_menu">মেনু</string>
+    <string name="sync_status_syncing">সিঙ্ক হচ্ছে...</string>
+    <string name="sync_status_synced">ক্লাউড সিঙ্কড</string>
+    <string name="sync_status_offline">অফলাইন মোড</string>
+    <string name="sync_status_offline_pending">অফলাইন (%d টি বাকি)</string>
+    <string name="sync_status_error">ক্লাউডে সংযোগ নেই • চেষ্টা করুন</string>
+    <string name="offline_banner_msg">আপনি অফলাইনে আছেন। সব তথ্য লোকালে সংরক্ষিত হচ্ছে এবং অনলাইনে এলেই অটো-সিঙ্ক হবে।</string>
+    <string name="offline_banner_pending_msg">আপনি অফলাইনে আছেন (%d টি পরিবর্তন বাকি)। অনলাইনে এলেই অটো-সিঙ্ক হবে।</string>
+
+    <!-- Add / Edit Medicine -->
+    <string name="add_medicine_title">ওষুধ যোগ করুন</string>
+    <string name="edit_medicine_title">ওষুধ সম্পাদনা করুন</string>
+    <string name="hint_med_name">ওষুধের নাম</string>
+    <string name="hint_dosage">মাত্রা (যেমন: 500mg)</string>
+    <string name="hint_frequency">খাওয়ার সময় নির্বাচন করুন</string>
+    <string name="hint_duration">মেয়াদ (দিন)</string>
+    <string name="btn_pick_time">সময় নির্বাচন করুন</string>
+    <string name="btn_save_medicine">ওষুধ সংরক্ষণ করুন</string>
+    <string name="btn_update_medicine">ওষুধ আপডেট করুন</string>
+    <string name="time_selected">সময়: %s</string>
+    <string name="meal_timing_label">খাবারের সাথে সম্পর্ক</string>
+    <string name="meal_before">খাবার আগে</string>
+    <string name="meal_after">খাবার পরে</string>
+    <string name="meal_with">খাবারের সাথে</string>
+    <string name="meal_anytime">যেকোনো সময়</string>
+    <string name="filter_all">সব</string>
+    <string name="hint_search_meds">ওষুধ খুঁজুন…</string>
+
+    <!-- Prescriptions & OCR -->
+    <string name="prescriptions_title">প্রেসক্রিপশন</string>
+    <string name="add_prescription_title">প্রেসক্রিপশন যোগ করুন</string>
+    <string name="hint_doctor_name">ডাক্তারের নাম</string>
+    <string name="hint_diagnosis">রোগ নির্ণয়</string>
+    <string name="hint_details">প্রেসক্রিপশনের বিবরণ</string>
+    <string name="hint_search">প্রেসক্রিপশন খুঁজুন…</string>
+    <string name="btn_save_prescription">প্রেসক্রিপশন সংরক্ষণ করুন</string>
+    <string name="no_prescriptions">কোনো প্রেসক্রিপশন পাওয়া যায়নি</string>
+    <string name="btn_scan_ocr">প্রেসক্রিপশন স্ক্যান ও অটো-ফিল</string>
+    <string name="btn_attach_gallery">গ্যালারি থেকে ছবি যুক্ত করুন</string>
+
+    <!-- Vitals -->
+    <string name="vitals_title">স্বাস্থ্য পরিমাপ (Vitals)</string>
+    <string name="vitals_subtitle">রক্তচাপ, ডায়াবেটিস, পালস, জ্বর ও ওজন</string>
+    <string name="btn_log_vital">তথ্য সংরক্ষণ</string>
+    <string name="no_vitals">এখনও কোনো পরিমাপ যোগ করা হয়নি</string>
+
+    <!-- Appointments -->
+    <string name="appointments_title">ডাক্তার অ্যাপয়েন্টমেন্ট</string>
+    <string name="appointments_subtitle">আসন্ন চেম্বার ভিজিট ও রিমাইন্ডার</string>
+    <string name="btn_add_appointment">+ নতুন</string>
+    <string name="no_appointments">কোনো অ্যাপয়েন্টমেন্ট নেই</string>
+
+    <!-- History & PDF -->
+    <string name="history_title">ইতিহাস ও রিপোর্ট</string>
+    <string name="history_subtitle">৭ দিনের চার্ট, স্ট্রিক ও ডাক্তারের PDF রিপোর্ট</string>
+    <string name="btn_export_pdf">PDF রিপোর্ট তৈরি ও শেয়ার করুন</string>
+
+    <!-- Settings -->
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_subtitle">থিম, সিকিউরিটি, ভাষা ও ক্লাউড সিঙ্ক</string>
+    <string name="setting_dark_mode">ডার্ক মোড</string>
+    <string name="setting_biometric">ফিঙ্গারপ্রিন্ট / অ্যাপ লক</string>
+    <string name="setting_language">ভাষা (English / বাংলা)</string>
+    <string name="setting_change_password">পাসওয়ার্ড পরিবর্তন করুন</string>
+    <string name="setting_sync_now">এখনই ক্লাউডে সিঙ্ক করুন</string>
+
+    <!-- Pharmacy -->
+    <string name="pharmacy_title">নিকটস্থ ফার্মেসি</string>
+    <string name="pharmacy_subtitle">আপনার কাছাকাছি ফার্মেসি খুঁজুন</string>
+    <string name="btn_find_pharmacy">ম্যাপে ফার্মেসি দেখুন</string>
+    <string name="location_fetching">অবস্থান খোঁজা হচ্ছে…</string>
+    <string name="location_found">অবস্থান: %1$.4f, %2$.4f</string>
+    <string name="location_error">লোকেশন পাওয়া যায়নি। অনুগ্রহ করে GPS চালু করুন।</string>
+
+    <!-- Emergency & Medical ID -->
+    <string name="emergency_title">জরুরি SOS ও মেডিকেল আইডি</string>
+    <string name="emergency_subtitle">দ্রুত SOS অ্যালার্ট ও জরুরি স্বাস্থ্য তথ্য</string>
+    <string name="btn_send_sms">SOS এসএমএস পাঠান</string>
+    <string name="btn_call_emergency">জরুরি নম্বরে কল করুন</string>
+    <string name="emergency_no_contact">কোনো জরুরি নম্বর নেই। প্রোফাইল আপডেট করুন।</string>
+    <string name="sms_sent">SOS মেসেজ সফলভাবে পাঠানো হয়েছে!</string>
+    <string name="sms_failed">এসএমএস পাঠানো যায়নি। অনুমতি পরীক্ষা করুন।</string>
+    <string name="medical_id_title">জরুরি মেডিকেল আইডি</string>
+    <string name="caregiver_alert_label">ওষুধ মিস করলে পরিবারকে অটো-অ্যালার্ট (৩০ মিনিট)</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_id">meditrack_reminders</string>
+    <string name="notification_channel_name">ওষুধের রিমাইন্ডার</string>
+    <string name="notification_title">ওষুধ খাওয়ার সময় হয়েছে</string>
+    <string name="notification_text">এখন %1$s (%2$s) খাওয়ার সময়</string>
+    <string name="notification_action_taken">খাওয়া হয়েছে</string>
+    <string name="notification_action_snooze">১০ মিনিট পর</string>
+
+    <!-- AI Talking Health Agent -->
+    <string name="ai_title">মেডিট্র্যাক AI</string>
+    <string name="ai_subtitle">টকিং হেলথ অ্যাসিস্ট্যান্ট</string>
+    <string name="ai_hint_ask">লিখুন বা মাইকে কথা বলুন…</string>
+    <string name="ai_voice_toggle">ভয়েস উত্তর</string>
+    <string name="ai_speak_listen">শুনুন</string>
+    <string name="ai_speaking">কথা বলছে… থামাতে ট্যাপ করুন</string>
+    <string name="ai_update_info">তথ্য আপডেট</string>
+    <string name="ai_chip_checkup">সম্পূর্ণ হেলথ চেকআপ</string>
+    <string name="ai_chip_meds">আমার ওষুধ</string>
+    <string name="ai_chip_rx">প্রেসক্রিপশন</string>
+    <string name="ai_chip_vitals">ভাইটাল বিশ্লেষণ</string>
+    <string name="ai_chip_lifestyle">খাবার ও পরামর্শ</string>
+    <string name="ai_chip_profile">আমার তথ্য</string>
+
+    <!-- General -->
+    <string name="btn_logout">লগআউট</string>
+    <string name="morning">সকাল</string>
+    <string name="afternoon">দুপুর</string>
+    <string name="night">রাত</string>
+    <string name="status_active">সক্রিয়</string>
+    <string name="status_completed">সম্পন্ন</string>
+    <string name="taken">খাওয়া হয়েছে</string>
+    <string name="pending">বাকি আছে</string>
+</resources>

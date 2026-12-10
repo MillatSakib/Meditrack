@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══════════════ Sky Blue Medical Palette (Dark Mode) ═══════════════ -->
+    <color name="colorPrimary">#38BDF8</color>
+    <color name="colorPrimaryDark">#0284C7</color>
+    <color name="colorPrimaryLight">#7DD3FC</color>
+    <color name="colorPrimaryContainer">#0C4A6E</color>
+    <color name="colorOnPrimary">#082F49</color>
+    <color name="colorOnPrimaryContainer">#E0F2FE</color>
+
+    <!-- Accent -->
+    <color name="colorAccent">#0EA5E9</color>
+    <color name="colorAccentLight">#38BDF8</color>
+    <color name="colorAccentDark">#0369A1</color>
+    <color name="colorSecondaryContainer">#0C4A6E</color>
+
+    <!-- Surfaces & Backgrounds -->
+    <color name="colorBackground">#0B1220</color>
+    <color name="colorSurface">#131E30</color>
+    <color name="colorSurfaceCard">#131E30</color>
+    <color name="colorSurfaceVariant">#1A2940</color>
+    <color name="colorSurfaceTint">#0C4A6E</color>
+    <color name="colorOutline">#334155</color>
+    <color name="colorOutlineVariant">#23334B</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#F1F5F9</color>
+    <color name="textSecondary">#94A3B8</color>
+    <color name="textTertiary">#64748B</color>
+    <color name="textHint">#64748B</color>
+
+    <!-- Semantic Containers -->
+    <color name="colorSuccess">#22C55E</color>
+    <color name="colorSuccessLight">#143322</color>
+    <color name="colorSuccessContainer">#143322</color>
+    <color name="colorWarning">#FBBF24</color>
+    <color name="colorWarningLight">#36280E</color>
+    <color name="colorWarningContainer">#36280E</color>
+    <color name="colorDanger">#F87171</color>
+    <color name="colorDangerLight">#3B181B</color>
+    <color name="colorDangerContainer">#2A161B</color>
+    <color name="colorInfo">#38BDF8</color>
+    <color name="colorInfoLight">#0C2B42</color>
+
+    <!-- Sky Blue Header Gradient (Dark Mode) -->
+    <color name="gradientStart">#082F49</color>
+    <color name="gradientMid">#075985</color>
+    <color name="gradientEnd">#0369A1</color>
+
+    <!-- Quick Action Soft Tints (Dark Mode) -->
+    <color name="cardMedicine">#132C44</color>
+    <color name="cardPrescription">#123026</color>
+    <color name="cardVitals">#162A4A</color>
+    <color name="cardAppointments">#241E44</color>
+    <color name="cardHistory">#112A3E</color>
+    <color name="cardPharmacy">#332613</color>
+    <color name="cardEmergency">#36181D</color>
+    <color name="cardSettings">#1E293B</color>
+    <color name="cardAi">#0D2B3E</color>
+
+    <color name="cardMedicineIcon">#38BDF8</color>
+    <color name="cardPrescriptionIcon">#4ADE80</color>
+    <color name="cardVitalsIcon">#60A5FA</color>
+    <color name="cardAppointmentsIcon">#A78BFA</color>
+    <color name="cardHistoryIcon">#38BDF8</color>
+    <color name="cardPharmacyIcon">#FBBF24</color>
+    <color name="cardEmergencyIcon">#F87171</color>
+    <color name="cardSettingsIcon">#CBD5E1</color>
+    <color name="cardAiIcon">#38BDF8</color>
+
+    <!-- Badges -->
+    <color name="badgeTakenBg">#143A24</color>
+    <color name="badgeTakenText">#86EFAC</color>
+    <color name="badgePendingBg">#0C3554</color>
+    <color name="badgePendingText">#7DD3FC</color>
+    <color name="badgeActiveBg">#0C3554</color>
+    <color name="badgeActiveText">#7DD3FC</color>
+
+    <!-- Chart -->
+    <color name="chartTaken">#38BDF8</color>
+    <color name="chartMissed">#23334B</color>
+    <color name="chartRingBg">#1B2C44</color>
+    <color name="chartRingGradStart">#0284C7</color>
+    <color name="chartRingGradEnd">#38BDF8</color>
+
+    <color name="ripple">#2638BDF8</color>
+    <color name="divider">#23334B</color>
+    <color name="statusBarColor">#082F49</color>
+</resources>

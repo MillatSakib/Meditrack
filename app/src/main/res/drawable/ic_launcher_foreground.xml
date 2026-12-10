@@ -1,0 +1,67 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- White shield/badge shape — main container -->
+    <path
+        android:pathData="M54,24 L72,30 C74,30.7 75.5,32.5 75.5,34.5 L75.5,52 C75.5,62 67,72 54,78 C41,72 32.5,62 32.5,52 L32.5,34.5 C32.5,32.5 34,30.7 36,30 L54,24z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Shield inner glow -->
+    <path
+        android:pathData="M54,27 L70,32.3 C71.2,32.7 72,33.9 72,35.2 L72,51.5 C72,60 65.2,69 54,74.5 C42.8,69 36,60 36,51.5 L36,35.2 C36,33.9 36.8,32.7 38,32.3 L54,27z"
+        android:fillColor="#E0F2F1" />
+
+    <!-- Plus/Cross medical symbol — horizontal bar -->
+    <path
+        android:pathData="M44,49 L64,49 L64,57 L44,57z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="44"
+                android:startY="53"
+                android:endX="64"
+                android:endY="53"
+                android:type="linear">
+                <item android:color="#FF006A60" android:offset="0.0" />
+                <item android:color="#FF00A896" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Plus/Cross medical symbol — vertical bar -->
+    <path
+        android:pathData="M50,41 L58,41 L58,65 L50,65z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="41"
+                android:endX="54"
+                android:endY="65"
+                android:type="linear">
+                <item android:color="#FF006A60" android:offset="0.0" />
+                <item android:color="#FF00A896" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Small pill capsule — bottom right accent -->
+    <path
+        android:pathData="M66,68 C66,66 67.5,64.5 69.5,64.5 C71.5,64.5 73,66 73,68 L73,75 C73,77 71.5,78.5 69.5,78.5 C67.5,78.5 66,77 66,75z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Pill capsule top half -->
+    <path
+        android:pathData="M66,68 C66,66 67.5,64.5 69.5,64.5 C71.5,64.5 73,66 73,68 L73,71.5 L66,71.5z"
+        android:fillColor="#A7F3D0" />
+
+    <!-- Heartbeat pulse accent — top left -->
+    <path
+        android:pathData="M30,38 L33,38 L34.5,34 L36.5,42 L38.5,36 L40,38 L42,38"
+        android:strokeWidth="1.5"
+        android:strokeColor="#80FFFFFF"
+        android:fillColor="#00000000" />
+
+</vector>

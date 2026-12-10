@@ -1,0 +1,167 @@
+<resources>
+    <string name="app_name">MediTrack</string>
+
+    <!-- Login / Register -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join MediTrack today</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_age">Age</string>
+    <string name="label_gender">Gender</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="hint_emergency_contact">Emergency Contact Number</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_register">Create Account</string>
+    <string name="text_no_account">Don\'t have an account? Register</string>
+    <string name="text_have_account">Already have an account? Sign In</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="dashboard_greeting">Hello, %s</string>
+    <string name="dashboard_subtitle">Your daily medication overview</string>
+    <string name="adherence_title">Today\'s Adherence</string>
+    <string name="upcoming_meds">Upcoming Medications</string>
+    <string name="no_meds_today">No medications scheduled</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="water_tracker_title">Daily Water Intake</string>
+    <string name="btn_add_glass">+1 Glass</string>
+
+    <!-- Action Buttons -->
+    <string name="action_add_medicine">Add Medicine</string>
+    <string name="action_prescriptions">Prescriptions</string>
+    <string name="action_pharmacy">Nearby Pharmacy</string>
+    <string name="action_emergency">Emergency SOS</string>
+    <string name="action_vitals">Health Vitals</string>
+    <string name="action_appointments">Appointments</string>
+    <string name="action_history">History &amp; PDF</string>
+    <string name="action_ai">AI</string>
+    <string name="action_ai_drawer">AI Health Agent</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_profile">Profile</string>
+    <string name="nav_rx">Rx</string>
+    <string name="nav_ai">AI</string>
+    <string name="nav_vitals">Vitals</string>
+    <string name="nav_visits">Visits</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_menu">Menu</string>
+    <string name="sync_status_syncing">Syncing...</string>
+    <string name="sync_status_synced">Cloud Synced</string>
+    <string name="sync_status_offline">Offline Mode</string>
+    <string name="sync_status_offline_pending">Offline (%d pending)</string>
+    <string name="sync_status_error">Cloud Unreachable • Retry</string>
+    <string name="offline_banner_msg">You are offline. Changes are saved locally and will sync automatically when online.</string>
+    <string name="offline_banner_pending_msg">You are offline (%d pending changes). Will auto-sync when online.</string>
+
+    <!-- Add / Edit Medicine -->
+    <string name="add_medicine_title">Add Medicine</string>
+    <string name="edit_medicine_title">Edit Medicine</string>
+    <string name="hint_med_name">Medicine Name</string>
+    <string name="hint_dosage">Dosage (e.g., 500mg)</string>
+    <string name="hint_frequency">Select Frequency</string>
+    <string name="hint_duration">Duration (days)</string>
+    <string name="btn_pick_time">Pick Time</string>
+    <string name="btn_save_medicine">Save Medicine</string>
+    <string name="btn_update_medicine">Update Medicine</string>
+    <string name="time_selected">Time: %s</string>
+    <string name="meal_timing_label">Meal Timing</string>
+    <string name="meal_before">Before Meal</string>
+    <string name="meal_after">After Meal</string>
+    <string name="meal_with">With Food</string>
+    <string name="meal_anytime">Anytime</string>
+    <string name="filter_all">All</string>
+    <string name="hint_search_meds">Search medicines…</string>
+
+    <!-- Prescriptions & OCR -->
+    <string name="prescriptions_title">Prescriptions</string>
+    <string name="add_prescription_title">Add Prescription</string>
+    <string name="hint_doctor_name">Doctor\'s Name</string>
+    <string name="hint_diagnosis">Diagnosis</string>
+    <string name="hint_details">Prescription Details</string>
+    <string name="hint_search">Search prescriptions…</string>
+    <string name="btn_save_prescription">Save Prescription</string>
+    <string name="no_prescriptions">No prescriptions found</string>
+    <string name="btn_scan_ocr">Scan Prescription &amp; Auto-Fill</string>
+    <string name="btn_attach_gallery">Attach from Gallery</string>
+
+    <!-- Vitals -->
+    <string name="vitals_title">Health Vitals</string>
+    <string name="vitals_subtitle">Track BP, Blood Sugar, Heart Rate, Temp &amp; Weight</string>
+    <string name="btn_log_vital">Log Vital</string>
+    <string name="no_vitals">No vitals recorded yet</string>
+
+    <!-- Appointments -->
+    <string name="appointments_title">Doctor Appointments</string>
+    <string name="appointments_subtitle">Upcoming chamber visits &amp; reminders</string>
+    <string name="btn_add_appointment">+ New</string>
+    <string name="no_appointments">No appointments scheduled</string>
+
+    <!-- History & PDF -->
+    <string name="history_title">Adherence &amp; Reports</string>
+    <string name="history_subtitle">7-day trend, streak &amp; doctor PDF summary</string>
+    <string name="btn_export_pdf">Export &amp; Share PDF Report</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Appearance, security, language &amp; cloud sync</string>
+    <string name="setting_dark_mode">Dark Mode</string>
+    <string name="setting_biometric">Biometric / Device App Lock</string>
+    <string name="setting_language">Language (English / বাংলা)</string>
+    <string name="setting_change_password">Change Password</string>
+    <string name="setting_sync_now">Sync Now with MongoDB Atlas</string>
+
+    <!-- Pharmacy -->
+    <string name="pharmacy_title">Nearby Pharmacy</string>
+    <string name="pharmacy_subtitle">Find pharmacies near you</string>
+    <string name="btn_find_pharmacy">Find Pharmacies on Map</string>
+    <string name="location_fetching">Fetching your location…</string>
+    <string name="location_found">Location: %1$.4f, %2$.4f</string>
+    <string name="location_error">Unable to get location. Please enable GPS.</string>
+
+    <!-- Emergency & Medical ID -->
+    <string name="emergency_title">Emergency SOS &amp; Medical ID</string>
+    <string name="emergency_subtitle">Quick SOS alerts &amp; life-saving medical info</string>
+    <string name="btn_send_sms">Send SOS SMS</string>
+    <string name="btn_call_emergency">Call Emergency Contact</string>
+    <string name="emergency_no_contact">No emergency contact registered. Please update your profile.</string>
+    <string name="sms_sent">SOS message sent successfully!</string>
+    <string name="sms_failed">Failed to send SMS. Check permissions.</string>
+    <string name="medical_id_title">Emergency Medical ID</string>
+    <string name="caregiver_alert_label">Auto-Alert Caregiver if dose missed (30m)</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_id">meditrack_reminders</string>
+    <string name="notification_channel_name">Medicine Reminders</string>
+    <string name="notification_title">Time for your medicine</string>
+    <string name="notification_text">It\'s time to take %1$s (%2$s)</string>
+    <string name="notification_action_taken">Mark as Taken</string>
+    <string name="notification_action_snooze">Snooze 10m</string>
+
+    <!-- AI Talking Health Agent -->
+    <string name="ai_title">MediTrack AI</string>
+    <string name="ai_subtitle">Talking Health Assistant</string>
+    <string name="ai_hint_ask">Ask or tap mic to talk…</string>
+    <string name="ai_voice_toggle">Voice Reply</string>
+    <string name="ai_speak_listen">Listen</string>
+    <string name="ai_speaking">Speaking… Tap to stop</string>
+    <string name="ai_update_info">Update Info</string>
+    <string name="ai_chip_checkup">Full Health Checkup</string>
+    <string name="ai_chip_meds">My Medicines</string>
+    <string name="ai_chip_rx">Prescriptions</string>
+    <string name="ai_chip_vitals">Analyze Vitals</string>
+    <string name="ai_chip_lifestyle">Diet &amp; Tips</string>
+    <string name="ai_chip_profile">My Info</string>
+
+    <!-- General -->
+    <string name="btn_logout">Logout</string>
+    <string name="morning">Morning</string>
+    <string name="afternoon">Afternoon</string>
+    <string name="night">Night</string>
+    <string name="status_active">Active</string>
+    <string name="status_completed">Completed</string>
+    <string name="taken">Taken</string>
+    <string name="pending">Pending</string>
+</resources>

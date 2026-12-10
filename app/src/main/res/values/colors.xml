@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══════════════ Sky Blue Medical Palette ═══════════════ -->
+    <color name="colorPrimary">#0284C7</color>
+    <color name="colorPrimaryDark">#0369A1</color>
+    <color name="colorPrimaryLight">#38BDF8</color>
+    <color name="colorPrimaryContainer">#E0F2FE</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnPrimaryContainer">#0C4A6E</color>
+
+    <!-- ═══════════════ Accent / Secondary ═══════════════ -->
+    <color name="colorAccent">#0EA5E9</color>
+    <color name="colorAccentLight">#7DD3FC</color>
+    <color name="colorAccentDark">#0284C7</color>
+    <color name="colorSecondaryContainer">#E0F2FE</color>
+
+    <!-- ═══════════════ Tertiary (Indigo Accent) ═══════════════ -->
+    <color name="colorTertiary">#0369A1</color>
+    <color name="colorTertiaryContainer">#DBEAFE</color>
+
+    <!-- ═══════════════ Surfaces & Backgrounds ═══════════════ -->
+    <color name="colorBackground">#F4F8FB</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorSurfaceCard">#FFFFFF</color>
+    <color name="colorSurfaceVariant">#EEF5FA</color>
+    <color name="colorSurfaceTint">#E0F2FE</color>
+    <color name="colorOutline">#CBD5E1</color>
+    <color name="colorOutlineVariant">#E2E8F0</color>
+
+    <!-- ═══════════════ Text Colors ═══════════════ -->
+    <color name="textPrimary">#0F172A</color>
+    <color name="textSecondary">#475569</color>
+    <color name="textTertiary">#64748B</color>
+    <color name="textHint">#94A3B8</color>
+    <color name="textOnPrimary">#FFFFFF</color>
+    <color name="textOnAccent">#FFFFFF</color>
+
+    <!-- ═══════════════ Status / Semantic Colors ═══════════════ -->
+    <color name="colorSuccess">#16A34A</color>
+    <color name="colorSuccessLight">#DCFCE7</color>
+    <color name="colorSuccessContainer">#DCFCE7</color>
+    <color name="colorWarning">#D97706</color>
+    <color name="colorWarningLight">#FEF3C7</color>
+    <color name="colorWarningContainer">#FEF3C7</color>
+    <color name="colorDanger">#DC2626</color>
+    <color name="colorDangerLight">#FEE2E2</color>
+    <color name="colorDangerContainer">#FEF2F2</color>
+    <color name="colorInfo">#0284C7</color>
+    <color name="colorInfoLight">#E0F2FE</color>
+
+    <!-- ═══════════════ Sky Blue Header Gradient ═══════════════ -->
+    <color name="gradientStart">#0369A1</color>
+    <color name="gradientMid">#0284C7</color>
+    <color name="gradientEnd">#0EA5E9</color>
+
+    <!-- ═══════════════ Quick Action Soft Tints ═══════════════ -->
+    <color name="cardMedicine">#E0F2FE</color>
+    <color name="cardPrescription">#ECFDF5</color>
+    <color name="cardVitals">#EFF6FF</color>
+    <color name="cardAppointments">#F5F3FF</color>
+    <color name="cardHistory">#F0F9FF</color>
+    <color name="cardPharmacy">#FEF3C7</color>
+    <color name="cardEmergency">#FEF2F2</color>
+    <color name="cardSettings">#F1F5F9</color>
+    <color name="cardAi">#ECFEFF</color>
+
+    <color name="cardMedicineIcon">#0284C7</color>
+    <color name="cardPrescriptionIcon">#15803D</color>
+    <color name="cardVitalsIcon">#2563EB</color>
+    <color name="cardAppointmentsIcon">#7C3AED</color>
+    <color name="cardHistoryIcon">#0369A1</color>
+    <color name="cardPharmacyIcon">#B45309</color>
+    <color name="cardEmergencyIcon">#DC2626</color>
+    <color name="cardSettingsIcon">#475569</color>
+    <color name="cardAiIcon">#0284C7</color>
+
+    <!-- ═══════════════ Chart / Ring Colors ═══════════════ -->
+    <color name="chartTaken">#0EA5E9</color>
+    <color name="chartMissed">#E2E8F0</color>
+    <color name="chartRingBg">#E0F2FE</color>
+    <color name="chartRingGradStart">#0284C7</color>
+    <color name="chartRingGradEnd">#38BDF8</color>
+
+    <!-- ═══════════════ Misc ═══════════════ -->
+    <color name="divider">#E2E8F0</color>
+    <color name="ripple">#1A0284C7</color>
+    <color name="shimmer">#330284C7</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="statusBarColor">#0369A1</color>
+    <color name="scrim">#52000000</color>
+
+    <!-- ═══════════════ Badge Pill Colors ═══════════════ -->
+    <color name="badgeTakenBg">#DCFCE7</color>
+    <color name="badgeTakenText">#166534</color>
+    <color name="badgePendingBg">#E0F2FE</color>
+    <color name="badgePendingText">#0369A1</color>
+    <color name="badgeActiveBg">#E0F2FE</color>
+    <color name="badgeActiveText">#0284C7</color>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/bnav_rx"
+        android:icon="@drawable/ic_rx"
+        android:title="@string/nav_rx" />
+    <item
+        android:id="@+id/bnav_ai"
+        android:icon="@drawable/ic_ai"
+        android:title="@string/nav_ai" />
+    <item
+        android:id="@+id/bnav_vitals"
+        android:icon="@drawable/ic_vitals"
+        android:title="@string/nav_vitals" />
+    <item
+        android:id="@+id/bnav_visits"
+        android:icon="@drawable/ic_calendar"
+        android:title="@string/nav_visits" />
+    <item
+        android:id="@+id/bnav_settings"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/nav_settings" />
+</menu>

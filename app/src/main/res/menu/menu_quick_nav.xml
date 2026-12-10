@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/group_primary" android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@drawable/ic_pill"
+            android:title="@string/dashboard_title" />
+        <item
+            android:id="@+id/nav_add_medicine"
+            android:icon="@drawable/ic_clock"
+            android:title="@string/action_add_medicine" />
+        <item
+            android:id="@+id/nav_prescriptions"
+            android:icon="@drawable/ic_rx"
+            android:title="@string/action_prescriptions" />
+        <item
+            android:id="@+id/nav_vitals"
+            android:icon="@drawable/ic_vitals"
+            android:title="@string/action_vitals" />
+        <item
+            android:id="@+id/nav_appointments"
+            android:icon="@drawable/ic_calendar"
+            android:title="@string/action_appointments" />
+        <item
+            android:id="@+id/nav_history"
+            android:icon="@drawable/ic_chart"
+            android:title="@string/action_history" />
+        <item
+            android:id="@+id/nav_pharmacy"
+            android:icon="@drawable/ic_hospital"
+            android:title="@string/action_pharmacy" />
+        <item
+            android:id="@+id/nav_emergency"
+            android:icon="@drawable/ic_sos"
+            android:title="@string/action_emergency" />
+        <item
+            android:id="@+id/nav_ai_assistant"
+            android:icon="@drawable/ic_ai"
+            android:title="@string/action_ai_drawer" />
+    </group>
+
+    <group android:id="@+id/group_account" android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/ic_person"
+            android:title="@string/action_profile" />
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="@string/action_settings" />
+    </group>
+</menu>
